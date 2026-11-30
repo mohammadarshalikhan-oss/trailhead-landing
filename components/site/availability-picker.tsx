@@ -76,13 +76,19 @@ export function AvailabilityPicker() {
         {checkedNights ? (
           <span className="inline-flex items-center gap-2">
             <CheckCircle2 className="size-4 text-primary" aria-hidden="true" />
-            Gear is open for {checkedNights} {checkedNights === 1 ? 'night' : 'nights'} —{' '}
-            <a href="#pricing" className="font-semibold underline underline-offset-4">
-              pick a kit
-            </a>
+            <span>
+              <span className="mr-1.5 rounded bg-primary/20 px-1.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary">
+                Demo
+              </span>
+              Sample result: {checkedNights} {checkedNights === 1 ? 'night' : 'nights'} selected.
+              Live booking isn&apos;t connected yet —{' '}
+              <a href="#pricing" className="font-semibold underline underline-offset-4">
+                see kits
+              </a>
+            </span>
           </span>
         ) : (
-          'Most kits ship out Friday and come back Monday.'
+          'Demo preview — availability shown here is sample data, not live inventory.'
         )}
       </p>
     </div>
