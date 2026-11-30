@@ -1,6 +1,6 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { DM_Sans, Fraunces } from 'next/font/google'
+import { DM_Sans, Fraunces, Montserrat } from 'next/font/google'
 import { ThemeProvider } from '@/components/theme-provider'
 import './globals.css'
 
@@ -10,6 +10,7 @@ const fraunces = Fraunces({
   variable: '--font-fraunces',
   axes: ['opsz', 'SOFT'],
 })
+const montserrat = Montserrat({ subsets: ['latin'], variable: '--font-montserrat' })
 
 export const metadata: Metadata = {
   title: 'Trailhead — Weekend Hiking & Camping Gear Rentals',
@@ -43,7 +44,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${dmSans.variable} ${fraunces.variable}`}
+      className={`${dmSans.variable} ${fraunces.variable} ${montserrat.variable}`}
     >
       <body className="antialiased">
         <ThemeProvider
